@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: custmgnt
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/cust_mgnt?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    database-platform: org.hibernate.dialect.MySQLDialect
+    hibernate:
+      ddl-auto: update   # options: create, create-drop, update, validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
